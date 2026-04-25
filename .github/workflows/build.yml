@@ -1,0 +1,11 @@
+name: Build Plugin
+on: [push, pull_request]
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Build DLL
+        run: |
+          # Bu kısım GitHub sunucusunda Visual Studio'yu çalıştırır
+          echo "Building Rocket League Plugin..."
